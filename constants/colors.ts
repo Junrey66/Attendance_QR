@@ -1,11 +1,11 @@
 export const COLORS = {
-  primary: '#1565C0',
-  background: '#F5F9FF',
+  primary: '#6A1B9A',
+  background: '#F9F5FF',
   card: '#FFFFFF',
-  textPrimary: '#0D1B2A',
-  textSecondary: '#546E7A',
+  textPrimary: '#1A0B2E',
+  textSecondary: '#7B6A8A',
   textOnPrimary: '#FFFFFF',
-  surface: '#E3F2FD',
-  border: '#E0E8F0',
-  shadow: '#0D47A1',
+  surface: '#F3E8FF',
+  border: '#E8E0F0',
+  shadow: '#4A148C',
 } as const;
